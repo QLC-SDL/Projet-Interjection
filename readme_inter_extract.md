@@ -4,9 +4,9 @@ Nous avons élaboré un script qui permet d'extraire l'ensemble des interjection
 
 Le code permet d'extraire une interjection:
 
-*Isolée de tout contexte avec une marge de 0.4 pour la rendre audible
-*Au sein d'un segment établi par un annotateur
-*Dans un contexte plus grand, soit une marge de 15sec avant l'interjection et 15sec après
+* Isolée de tout contexte avec une marge de 0.4 pour la rendre audible
+* Au sein d'un segment établi par un annotateur
+* Dans un contexte plus grand, soit une marge de 15sec avant l'interjection et 15sec après
 
 ## Déroulement du traitement
 ```
@@ -72,3 +72,8 @@ Si le dossier de transcription contient "ESLO2_REPAS_1023_C" mais que l'enregist
 Si vous souhaitez modifier les interjections à cibler, il vous suffit de modifier l'expression régulière ligne 37
 Attention à ce que l'interjection ajouté fasse bien partie des interjections indiquées à la page 38 du [guide d'annotation ESLO](https://api.nakala.fr/embed/10.34847/nkl.47530wys/0d3fa8b1f46fc71ce277697e40ea641180ab8a44) 
 
+## Obtenir d'autres fichiers ESLO
+
+Pour téléchargé des fichiers ESLO il est possible d'aller sur Cocoon pour avoir accès à [ESLO1](https://cocoon.huma-num.fr/exist/crdo/search2.xql?lang=fr&collection=http%3A%2F%2Fcocoon.huma-num.fr%2Fpub%2FCOLLECTION_cocoon-a2122bda-ca53-3bfd-8605-cd644967c300) et [ESLO2](https://cocoon.huma-num.fr/exist/crdo/search2.xql?lang=fr&collection=http%3A%2F%2Fcocoon.huma-num.fr%2Fpub%2FCOLLECTION_cocoon-9d359d67-480c-3eb5-85f4-0f63f7d22581)
+
+Téléchargez le fichier XML/Transcriber et le fichier audio correspondant, et ajouter les dans vos dossier contenants vos transcription et vos fichiers audios.
